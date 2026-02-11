@@ -1,0 +1,6 @@
+*.bin
+*.safetensors
+*.h5
+checkpoint-*/
+__pycache__/
+runs/
